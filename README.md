@@ -1,0 +1,1 @@
+This is a learning project I built to learn how to make centered block in Rust with Ratatui.
